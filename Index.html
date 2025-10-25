@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CSC Centre - Jan Seva Kendra</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header gradient">
+    <div class="container">
+      <h1>CSC Centre - Jan Seva Kendra</h1>
+      <p>Air/Train Ticket Reservation, PAN Card, Exams, Scholarships, Recharges, Aadhaar Services, Typing & Design Classes</p>
+      <nav aria-label="Main Navigation">
+        <ul class="nav">
+          <li><a href="#services">सेवाएं</a></li>
+          <li><a href="#about">हमारे बारे में</a></li>
+          <li><a href="#contact">संपर्क</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section id="services" class="card">
+      <h2>हमारी सेवाएं</h2>
+      <p>नीचे सभी प्रकार की सेवाएं clickable हैं। हर सेवा पर क्लिक करें ताकि उसके Varianten खुलें।</p>
+
+      <div id="serviceGrid" class="grid"></div>
+    </section>
+
+    <section id="details" class="card hidden" aria-labelledby="details-title">
+      <h2 id="details-title">Variant Details</h2>
+      <button id="backBtn" class="btn btn-secondary" aria-label="Back">← वापस</button>
+
+      <div id="variantList" class="variant-list"></div>
+      <div id="variantDetails" class="variant-details" aria-live="polite"></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 CSC Centre. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>
